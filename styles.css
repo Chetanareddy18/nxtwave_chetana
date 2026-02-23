@@ -1,0 +1,54 @@
+h1 {
+    color: #2c3e50;
+    font-family: "Roboto";
+    text-align: center; 
+}
+h2 {
+    color: #609edd;
+    font-family: "Roboto";
+}
+h3 {
+    color: #34495e;
+    font-style: italic;
+    margin-top: 10px;
+}
+hr {
+    border: 1px solid #ddd;
+    margin: 20px 0;
+}
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+}
+div {
+    padding: 15px;
+    border-radius: 10px;
+}
+span {
+    color: #e67e22;
+    font-weight: bold;
+}
+time {
+    display: block;
+    margin-top: 10px;
+    color: #777;
+    font-size: 14px;
+}
+.image{
+    width: 280px;
+    height: 300px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+a {
+    color: #2980b9;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+
